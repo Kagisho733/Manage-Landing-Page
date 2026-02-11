@@ -1,0 +1,228 @@
+.container{
+    display: flex;
+    justify-content: baseline;
+    justify-content: space-around;
+}
+
+
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+ul button{
+    background-color: hsl(12, 88%, 59%);
+    display: flex;;
+    border-radius: 8px;
+    height: 25px;
+    border-style: none;
+}
+
+.parent1{
+    display: flex;
+    justify-content: space-around;
+  
+}
+
+.bring{
+  padding-top: 60px;
+}
+
+
+.bring button{
+     background-color: hsl(12, 88%, 59%);
+      border-radius: 8px;
+    height: 25px;
+    border-style: none;
+}
+
+.tr1{
+    display: flex;
+   
+}
+
+.ad1{
+    display: flex;
+   
+}
+
+.ad1 h4{
+ background-color:hsl(12, 88%, 59%); 
+ border-radius: 4px;
+ height: 20px;
+ width: 22px ;
+padding: 1px;
+
+color: white;
+
+
+}
+
+.tr1 h4{
+ background-color:hsl(12, 88%, 59%); 
+ border-radius: 4px;
+ height: 20px;
+ width: 22px ;
+padding: 1px;
+color: white;
+
+}
+
+.ev1{
+    display: flex;
+ 
+}
+
+.ev1 h4{
+ background-color:hsl(12, 88%, 59%); 
+ border-radius: 4px;
+ height: 20px;
+ width: 22px ;
+padding: 1px;
+color: white;
+}
+
+.heading{
+text-align: center;
+}
+
+.anisha{
+background-color:  hsl(0, 0%, 98%);
+text-align: center;
+}
+
+.ali{
+background-color:  hsl(0, 0%, 98%);
+text-align: center;
+
+}
+
+.richard{
+background-color: hsl(0, 0%, 98%);
+text-align: center;
+}
+
+.shanai{
+background-color:  hsl(0, 0%, 98%);
+text-align: center;
+}
+
+.shanai img{
+height: 5rem;
+
+}
+
+.richard img{
+height: 5rem;
+
+}
+
+
+.anisha img{
+height: 5rem;
+}
+
+.ali img{
+height: 5rem;
+}
+
+
+.parent2{
+    display: flex;
+    justify-content: space-around;
+}
+
+.parent3{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+
+}
+
+.btn button{
+ background-color: hsl(12, 88%, 59%);
+      border-radius: 8px;
+    height: 25px;
+    border-style: none;
+
+}
+
+.btn2{
+    padding-top:  70px;
+    border: white;
+}
+
+.btn2 button{
+ background-color: white;
+      border-radius: 8px;
+    height: 25px;
+    color: hsl(12, 88%, 59%);
+    border-style: none;
+
+}
+
+.btn{
+    text-align: center;
+}
+.thirdc button{
+    background-color:  hsl(12, 88%, 59%);
+    border-radius: 2rem;
+    border-style: none;
+}
+
+
+.simplify{
+    background-color:  hsl(12, 88%, 59%);
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 60px;
+   
+}
+
+.simplifyH h1{
+    padding-top: 44px;
+    color: white;
+}
+
+.picons{
+    background-color:  hsl(228, 39%, 23%);
+   
+}
+
+.homef{
+    display: flex;
+    justify-content: space-around;
+}
+
+.attribution{
+    color: white;
+    text-align: center;
+}
+
+a{
+    color: white;
+}
+
+.mySlides {display:none;}
+
+@media all and (max-width: 480px) { 
+
+    .parent1{
+        flex-direction: column-reverse;
+    }
+
+    .parent2{
+        flex-direction: column;
+    }
+
+     .footer{
+        flex-direction: column-reverse;
+    }
+
+     .simplify{
+       flex-direction: column;
+       text-align: center;
+    }
+}
